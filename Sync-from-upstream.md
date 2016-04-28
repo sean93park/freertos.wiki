@@ -7,7 +7,7 @@ git push origin --all
 ```
 
 
-#### import new tags
+#### Import new tags
 ```
 # list new tags
 git branch -a
@@ -17,5 +17,12 @@ git branch -a
 git tag (tag_name) refs/remotes/tags/(tag_name)
 
 # push to  github
+git push origin --tags
+```
+
+#### Old way (?)
+```
+git checkout tags/V8.2.2
+git tag "V8.2.2"
 git push origin --tags
 ```
