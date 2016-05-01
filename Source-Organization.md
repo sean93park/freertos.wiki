@@ -18,5 +18,5 @@ Memory management
 
 ### Demo
 * The majority of the demo application code 
-** is common to all ports and 
-** is contained in the `FreeRTOS/Demo/Common/Minimal`
+  * is common to all ports and 
+  * is contained in the `FreeRTOS/Demo/Common/Minimal`
