@@ -15,6 +15,8 @@ git branch -a
 
 # make a tag from remote (svn) tag
 git tag (tag_name) refs/remotes/tags/(tag_name)
+# for example,
+git tag V9.0.0rc2 refs/remotes/tags/V9.0.0rc2
 
 # push to  github
 git push origin --tags
