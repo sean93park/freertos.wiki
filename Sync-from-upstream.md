@@ -1,11 +1,15 @@
 ### Sync from upstream
+to my sync folder
+```
+cd ~/usbdisk/x86/github/sean93park/freertos.svn2github/freertos.code
+```
 
+sync
 ```
 git svn fetch
 git svn rebase
 git push origin --all
 ```
-
 
 #### Import new tags
 ```
