@@ -19,3 +19,6 @@ Quick start
 
 Using FreeRTOS multi-tasking in Arduino
 * https://create.arduino.cc/projecthub/feilipu/using-freertos-multi-tasking-in-arduino-ebc3cc?ref=user&ref_id=9350&offset=1
+
+FreeRTOS Arduino In github
+* https://github.com/greiman/FreeRTOS-Arduino
